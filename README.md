@@ -86,3 +86,5 @@ The raw files are not included in this repository. Download them from open.toron
 - "Slower than expected" is not the same as "underserved"; the cause is not known.
 - The risk measure uses two crude proxies (building age and tall apartments).
 - 26 incidents have a station code that does not match a known station; they are kept.
+
+Read the full article: https://medium.com/@zthoque/toronto-fire-response-who-waits-longest-for-the-fire-department-3a09645f7f17
